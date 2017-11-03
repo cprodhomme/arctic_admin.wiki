@@ -1,3 +1,5 @@
+issue [#16](https://github.com/cle61/arctic_admin/issues/16)
+
 Check the version of activeadmin installed in your project.
 If you use it from github, use the branch `2-0-alpha` for arctic_admin like this :
 
